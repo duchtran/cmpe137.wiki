@@ -1,6 +1,24 @@
 # Product Functions
 
-## Front-end User related
+## Back-end Server (Duc)
+
+### Data Structure
+
+1. user data (ID/name/password/friend/album...)
+2. album data (ID/name/description/shared_or_owned/photo...)
+3. photo data (ID/name/notes/location/comments...)
+
+### Database
+
+database for the above data.
+
+### Interface
+
+the interface of above data.
+
+enable front-end get and set specific data.
+
+## Front-end User related (Ai)
 
 ### Splash Screen
 
@@ -18,7 +36,7 @@ invite user’s friends in the facebook.
 
 share photos with one or more friends.
 
-## Front-end Album related
+## Front-end Album related (Yunfan)
 
 ### Album Overview Screen
 
@@ -41,7 +59,7 @@ view or edit the name, description and the photos of this album.
 2. enter Photo Create Screen to create a new photo in this album.
 3. enter Photo Detail Screen to see the photo.
 
-## Front-end Photo related
+## Front-end Photo related (Jon)
 
 ## Photo Create Screen
 
