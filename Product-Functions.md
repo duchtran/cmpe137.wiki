@@ -61,14 +61,14 @@ view or edit the name, description and the photos of this album.
 
 ## Front-end Photo related (Jon)
 
-## Photo Create Screen (PhotoCreateActivity)
+### Photo Create Screen (PhotoCreateActivity)
 
 selection photo and enter the notes and location.
 
-## Photo Detail Screen (PhotoDetailActivity)
+### Photo Detail Screen (PhotoDetailActivity)
 
 view the photo and its comments or add new comments.
 
-## Photo Search Screen (PhotoSearchActivity)
+### Photo Search Screen (PhotoSearchActivity)
 
 search keywords in the name and description.
